@@ -1,4 +1,13 @@
 # 💫 About Me:
+Computer Science Engineering student specializing in Data Science, passionate about technology, software development, and solving real-world problems.
+
+Interested in **Data Science, Data Analytics, Artificial Intelligence & Machine Learning, Data Engineering, Power BI, Networking, and Software Development.**
+
+Skilled in Python, SQL, Flask, HTML, CSS, JavaScript, SQLite, and Git. Interested in data visualization, database management, network technologies, and building practical software solutions.
+
+Always eager to learn new technologies, develop technical skills, and collaborate on innovative projects.
+
+**Open to internships, entry-level opportunities, and collaborations across Data, Software Development, and IT domains.** 🚀
 🔭 Working on real-world projects using Python and Flask.<br><br>🌱 Exploring Data Science, Data Engineering, and AI/ML.<br><br>💡 Interested in problem-solving and learning new technologies.<br><br>🔐 Developed Fyloq, a secure temporary file-sharing platform.<br><br>🤝 Open to internships, collaborations, and learning opportunities.<br><br>🎯 My goal is to become a skilled Data Scientist / Data Engineer.
 
 
